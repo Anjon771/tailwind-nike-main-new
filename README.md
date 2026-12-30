@@ -1,39 +1,20 @@
-# About
+# Hold On
 
-The project is made to improve the skills of **Tailwind CSS** framework and its interaction with **React** library.
+A shop for windy days. It works on phones and computers.
 
-The knowledge gained from the JavaScript Mastery training course was used.
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-## Features
+## Run it
 
-* Maximizing Tailwind CSS
-* Best Practices
-* Complex Hero Section
-* For the convenience of further development of the project, the business logic of the application is implemented, dynamic data is placed in a separate folder **"constants"**.
+Open `index.html` in a browser. There is nothing to install.
 
-## Result
+## Change it
 
-![](https://github.com/getFrontend/tailwind-nike/blob/main/public/nike-preview.png?raw=true)
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-✔ Mobile-first workflow 
+This is a demo. Orders are not sent anywhere.
 
-✔ [Fully valid code](https://validator.w3.org/nu/?doc=https%3A%2F%2Fnike-jdi.vercel.app%2F) 
+## Source
 
-✔ HTML Semantic Tags
-
-### PageSpeed Insights
-
-<img src="https://github.com/getFrontend/tailwind-nike/blob/main/public/tailwind-nike_mobile.png?raw=true" width="49%"/> <img src="https://github.com/getFrontend/tailwind-nike/blob/main/public/tailwind-nike_desktop.png?raw=true" width="49%"/>
-
-✅ Mobile: 92 / 93 / 100 / 100
-
-✅ Desktop: 98 / 93 / 100 / 100
-
-## React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Based on a Tailwind CSS and React practice project. The page, styles and scripts were rewritten; the pictures were drawn for this version.

@@ -1,17 +1,60 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nike Landing Page with React JS & Tailwind CSS">
-  <link rel="icon" type="image/svg+xml" href="/favicon.ico">
-  <title>Nike - Just Do It!</title>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hold On | A shop for windy days</title>
+<meta name="description" content="A page for a shop that sells heavy things. Go for a walk as you scroll, while the wind gets stronger and stronger.">
+<link rel="icon" href="img/kit.webp">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.jsx"></script>
-</body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Hold On</a>
+  <nav aria-label="Main"><a href="#make">The walk</a><a href="#menu">Heavy</a><a href="#about">Aunt Fay</a><a href="#find">Land</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<svg class="hl" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90Q400 0 760 70T1200 40V200H0Z" fill="#1c9c6b"/></svg>
+  <h1><span><i>Walk home</i></span> <span><i>by air</i></span></h1>
+  <div class="pr"><svg viewBox="0 0 640 640" role="img" aria-label="A kite pulling a boot into the sky"><path d="M430 300Q330 330 350 410T240 470" stroke="#17324d" stroke-width="6" fill="none"/><path d="M352 370l-34-18 6 38zM352 370l34 16-8-38z" fill="#ffd23f"/><g transform="rotate(24 480 170) translate(290 -10) scale(1.02)"><path d="M200 20L330 150L200 330L70 150Z" fill="#ff5a3c"/><path d="M200 20L330 150H200ZM70 150H200V330Z" fill="#ffd23f"/><path d="M200 20V330M70 150H330" stroke="#17324d" stroke-width="7"/></g><g class="sw"><g transform="translate(80 400) rotate(-14) scale(.62)"><path d="M80 60H200V200Q290 210 330 260V300H80Z" fill="#17324d"/><path d="M70 300H340V344H70Z" fill="#ff5a3c"/><path d="M80 60H200V96H80Z" fill="#ffd23f"/><path d="M196 130H150M200 164H156M214 200L176 214" stroke="#fff" stroke-width="10" stroke-linecap="round"/></g></g></svg></div>
+  <div class="say"><p>Heavy boots, heavy soup, and one very good stone. For people who want to stay here.</p><a class="btn" href="#menu">Stay down</a></div>
+</div></section>
 
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="cgu"><rect width="600" height="600" rx="40"/></clipPath></defs><g clip-path="url(#cgu)"><rect width="600" height="600" fill="#bfe6fa"/><g id="cl" fill="#fff"><path d="M60 130Q60 100 92 104Q104 74 138 88Q170 80 172 110Q196 112 192 134H66Q60 134 60 130ZM420 80Q420 54 448 58Q460 34 490 46Q518 40 520 64Q540 66 536 86H426Q420 84 420 80Z"/></g><path d="M0 520H600V600H0Z" fill="#1c9c6b"/><g id="tr"><path d="M-10 0Q-4-110 0-190" stroke="#8a5a34" stroke-width="22" fill="none"/><g id="tl"><circle cy="-220" r="66" fill="#128055"/><circle cx="-46" cy="-180" r="44" fill="#128055"/><circle cx="46" cy="-180" r="44" fill="#128055"/></g></g><g id="lp"><path d="M380 524V200" stroke="#17324d" stroke-width="14"/><path d="M356 200H404L396 150H364Z" fill="#ffd23f"/><path d="M352 200H408V212H352ZM360 140H400V152H360Z" fill="#17324d"/></g><g id="pe"><g><g id="wr"><path d="M7-124V-14" stroke="#3a5f86" stroke-width="30" stroke-linecap="round"/><path d="M-11 0Q-11-20 9-20Q21-16 41-10V0Z" fill="#17324d"/></g><g id="wb"><path d="M0-216V-140" stroke="#ff5a3c" stroke-width="25" stroke-linecap="round"/><path d="M0-138V-124" stroke="#8a5636" stroke-width="22" stroke-linecap="round"/></g><g id="wl"><path d="M-7-124V-14" stroke="#3a5f86" stroke-width="30" stroke-linecap="round"/><path d="M-25 0Q-25-20 -5-20Q7-16 27-10V0Z" fill="#17324d"/></g><path d="M-34-228Q0-254 34-228L38-108H-38Z" fill="#ff5a3c"/><g id="wh"><path d="M-12-262H12V-234H-12Z" fill="#8a5636"/><circle cx="4" cy="-290" r="38" fill="#8a5636"/><path d="M40-296L52-280L38-276Z" fill="#8a5636"/><circle cx="24" cy="-298" r="5" fill="#201a35"/><path d="M14-268Q24-262 32-268" stroke="#201a35" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-36-276Q-46-334 4-332Q44-332 42-306Q14-316-2-300Q-10-276-36-276Z" fill="#201a35"/></g><g id="wa"><path d="M0-216V-140" stroke="#ff5a3c" stroke-width="25" stroke-linecap="round"/><path d="M0-138V-124" stroke="#8a5636" stroke-width="22" stroke-linecap="round"/></g></g></g><g id="ht"><path d="M-46 0H58V-10H-46ZM-30-8V-46H38V-8Z" fill="#7b3ff2"/><path d="M-30-8V-20H38V-8Z" fill="#ffd23f"/></g><g id="wi" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none"><path d="M0 0H120Q160 0 160-24T136-46M-100 90H60M60 180H220Q250 180 250 204T226 224M-140 260H-20"/></g></g></svg></div>
+  <div><h2>A nice little walk</h2><ol id="steps">
+    <li><h3>A light wind</h3><p>Fresh air is good for you. Button your coat.</p></li>
+    <li><h3>There goes the hat</h3><p>It was a nice hat. It is somebody’s hat now.</p></li>
+    <li><h3>Hold the post</h3><p>Do not look down. Do not wave to your neighbour.</p></li>
+    <li><h3>Home, nearly</h3><p>It is not your tree. The view is good.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Very heavy things</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Aunt Fay went to the shop</h2><p class="rise">Aunt Fay went out for milk in 1983, on a windy Tuesday. We get a postcard every spring, always from a little further east.</p><p class="rise">She still has not found milk. She says the birds are kind.</p></div>
+  <div class="pic2 rise"><img src="img/hat.webp" alt="A green hat with a string" width="560" height="518" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/sto.webp" alt="A grey stone with a red bow" width="523" height="392" loading="lazy"></div>
+  <div><h2 class="rise">How do I land?</h2><p class="rise">Eat something. If you have no soup with you, think of your work. It pulls most people down quickly.</p><p class="rise"><a class="btn" href="#menu">Get the soup</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(24vw,384px)"><span style="--i:0">W</span><span style="--i:1">h</span><span style="--i:2">o</span><span style="--i:3">o</span><span style="--i:4">s</span><span style="--i:5">h</span></p><div class="wrap foot"><p>See you in the next town.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
